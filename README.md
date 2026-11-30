@@ -82,7 +82,7 @@
       <td align="left">Sorting algorithms, Optimization</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="9"><kbd>M 2</kbd></td>
+      <td align="center" valign="middle" rowspan="10"><kbd>M 2</kbd></td>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_00"><strong>Python Module 00</strong></a></td>
       <td align="center">🟢 Completed</td>
       <td align="center"><code>100 / 100</code></td>
@@ -141,6 +141,34 @@
       <td align="center">⚪ Pending</td>
       <td align="center">-</td>
       <td align="left">Pathfinding, Algorithms</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="1"><kbd>M 3</kbd></td>
+      <td align="left"><em>Comming soon...</em></a></td>
+      <td align="center">⚪ Pending</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">-</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="1"><kbd>M 4</kbd></td>
+      <td align="left"><em>Comming soon...</em></a></td>
+      <td align="center">⚪ Pending</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">-</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="1"><kbd>M 5</kbd></td>
+          <td align="left"><em>Comming soon...</em></a></td>
+      <td align="center">⚪ Pending</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">-</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" rowspan="1"><kbd>M 6</kbd></td>
+      <td align="left"><em>Comming soon...</em></a></td>
+      <td align="center">⚪ Pending</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">-</td>
     </tr>
   </tbody>
 </table>
