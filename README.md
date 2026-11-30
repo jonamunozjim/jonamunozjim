@@ -120,13 +120,19 @@
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_06"><strong>Python Module 06</strong></a></td>
-      <td align="center">⚪ Pending</td>
-      <td align="center">-</td>
+      <td align="center">🟢 Completed</td>
+      <td align="center">100 / 100</td>
       <td align="left">Advanced OOP, Databases</td>
     </tr>
     <tr>
+      <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_09"><strong>Python Module 09</strong></a></td>
+      <td align="center">🟢 Completed</td>
+      <td align="center"><code>100 / 100</code></td>
+      <td align="left">Data validation, Pydantic</td>
+    </tr>
+    <tr>
       <td align="left"><strong>born2beroot</strong></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center">🔵 In Progress</td>
       <td align="center">-</td>
       <td align="left">System administration, Virtualization</td>
     </tr>
