@@ -132,13 +132,13 @@
     </tr>
     <tr>
       <td align="left"><strong>born2beroot</strong></td>
-      <td align="center">🔵 In Progress</td>
-      <td align="center">-</td>
+      <td align="center">🟢 Completed</td>
+      <td align="center">125 / 125</td>
       <td align="left">System administration, Virtualization</td>
     </tr>
     <tr>
       <td align="left"><strong>A-Maze-ing</strong></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center">🔵 In Progress</td>
       <td align="center">-</td>
       <td align="left">Pathfinding, Algorithms</td>
     </tr>
