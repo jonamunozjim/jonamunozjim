@@ -14,7 +14,7 @@
   <tr>
     <td align="center" width="250">
       <h3>Current Level</h3>
-      <h2>2.00</h2>
+      <h2>3.08</h2>
     </td>
     <td align="center" width="250">
       <h3>Campus</h3>
