@@ -14,7 +14,7 @@
   <tr>
     <td align="center" width="250">
       <h3>Current Level</h3>
-      <h2>3.08</h2>
+      <h2>3.32</h2>
     </td>
     <td align="center" width="250">
       <h3>Campus</h3>
@@ -35,7 +35,7 @@
 
 | Milestone 0 | Milestone 1 | Milestone 2 | Milestone 3 | Milestone 4 | Milestone 5 | Milestone 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| <code>🟢 Completed</code> | <code>🟢 Completed</code> | <code>🔵 In Progress</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> |
+| <code>🟢 Completed</code> | <code>🟢 Completed</code> | <code>🟢 Completed</code> | <code>🔵 In Progress</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> |
 
 <br>
 
@@ -137,9 +137,9 @@
       <td align="left">System administration, Virtualization</td>
     </tr>
     <tr>
-      <td align="left"><strong>A-Maze-ing</strong></td>
-      <td align="center">🔵 In Progress</td>
-      <td align="center">-</td>
+      <td align="left"><a href="https://github.com/jonamunozjim/a-maze-ing"><strong>A-Maze-ing</strong></a></td>
+      <td align="center">🟢 Completed</td>
+      <td align="center">125 / 125</td>
       <td align="left">Pathfinding, Algorithms</td>
     </tr>
     <tr>
