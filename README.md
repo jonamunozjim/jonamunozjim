@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Jonatan Muñoz · <code>jmunoz-j</code></h1>
   <p>
-    <strong>Automotive Quality Engineering (10+ yrs) ➔ Systems &amp; Software Development</strong>
+    <strong>Automotive Quality Engineering (10+ yrs) ➔ Systems &amp; Software Development</strong><br>42 Málaga Fundación Telefónica student
   </p>
   <p>
     <a href="http://linkedin.com/in/jonatanmunoz">
