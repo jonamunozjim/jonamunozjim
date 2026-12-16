@@ -131,7 +131,7 @@
       <td align="left">Data validation, Pydantic</td>
     </tr>
     <tr>
-      <td align="left"><strong>born2beroot</strong></td>
+      <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/b2br"><strong>born2beroot</strong></a></td>
       <td align="center">🟢 Completed</td>
       <td align="center">125 / 125</td>
       <td align="left">System administration, Virtualization</td>
@@ -143,11 +143,23 @@
       <td align="left">Pathfinding, Algorithms</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="1"><kbd>M 3</kbd></td>
-      <td align="left"><em>Comming soon...</em></a></td>
+      <td align="center" valign="middle" rowspan="3"><kbd>M 3</kbd></td>
+      <td align="left"><strong>Codexion</strong></td>
+      <td align="center">🔵 In Progress</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">Concurrency, POSIX threads, Mutexes (C)</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Call me maybe</strong></td>
       <td align="center">⚪ Pending</td>
       <td align="center"><code>-</code></td>
-      <td align="left">-</td>
+      <td align="left">LLM Function Calling, Constrained decoding, Pydantic</td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Fly-in</strong></td>
+      <td align="center">⚪ Pending</td>
+      <td align="center"><code>-</code></td>
+      <td align="left">Pathfinding, Graph algorithms, OOP (Python)</td>
     </tr>
     <tr>
       <td align="center" valign="middle" rowspan="1"><kbd>M 4</kbd></td>
