@@ -4,7 +4,7 @@
     <source media="(prefers-color-scheme: light)" srcset="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg">
     <img alt="42 Logo" src="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg" width="80">
   </picture>
-  <h2> Jonatan (jmunoz-j) | 42 Málaga Fundación Telefónica | Dashboard</h2>
+  <h2>Jonatan (jmunoz-j) | 42 Málaga Fundación Telefónica | Dashboard</h2>
   <p><i>Software Developer | Quality Engineering | Cursus Student</i></p>
 </div>
 
@@ -35,10 +35,9 @@
 
 | Milestone 0 | Milestone 1 | Milestone 2 | Milestone 3 | Milestone 4 | Milestone 5 | Milestone 6 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| <code>🟢 Completed</code> | <code>🟢 Completed</code> | <code>🟢 Completed</code> | <code>🔵 In Progress</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> | <code>⚪ Pending</code> |
+| <code>🟢&nbsp;Completed</code> | <code>🟢&nbsp;Completed</code> | <code>🟢&nbsp;Completed</code> | <code>🔵&nbsp;In&nbsp;Progress</code> | <code>⚪&nbsp;Pending</code> | <code>⚪&nbsp;Pending</code> | <code>⚪&nbsp;Pending</code> |
 
 <br>
-
 
 <div align="center">
   <h3>Common Core Progress</h3>
@@ -56,129 +55,129 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center" valign="middle"><kbd>M 0</kbd></td>
+      <td align="center" valign="middle"><kbd>M&nbsp;0</kbd></td>
       <td align="left"><a href="https://github.com/jonamunozjim/M0-libft"><strong>Libft</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Dynamic memory, Linked lists (C)</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="3"><kbd>M 1</kbd></td>
+      <td align="center" valign="middle" rowspan="3"><kbd>M&nbsp;1</kbd></td>
       <td align="left"><a href="https://github.com/jonamunozjim/M1_ft_printf"><strong>ft_printf</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Variadic functions, Parsing</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/M1_get_next_line"><strong>get_next_line</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>125 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>125&nbsp;/&nbsp;100</code></td>
       <td align="left">File descriptors, Static variables</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/M1_push_swap"><strong>push_swap</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>125 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>125&nbsp;/&nbsp;100</code></td>
       <td align="left">Sorting algorithms, Optimization</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="10"><kbd>M 2</kbd></td>
+      <td align="center" valign="middle" rowspan="10"><kbd>M&nbsp;2</kbd></td>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_00"><strong>Python Module 00</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Basic Python, Syntax</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_01"><strong>Python Module 01</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Object-Oriented Programming (OOP)</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_02"><strong>Python Module 02</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Data structures, Arrays</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_03"><strong>Python Module 03</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Inheritance, Polymorphism</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_04"><strong>Python Module 04</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Built-in functions, Specificities</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_05"><strong>Python Module 05</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Exceptions, File I/O</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_06"><strong>Python Module 06</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center">100 / 100</td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Advanced OOP, Databases</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/Python_Module_09"><strong>Python Module 09</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center"><code>100 / 100</code></td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>100&nbsp;/&nbsp;100</code></td>
       <td align="left">Data validation, Pydantic</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/b2br"><strong>born2beroot</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center">125 / 125</td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>125&nbsp;/&nbsp;125</code></td>
       <td align="left">System administration, Virtualization</td>
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/jonamunozjim/a-maze-ing"><strong>A-Maze-ing</strong></a></td>
-      <td align="center">🟢 Completed</td>
-      <td align="center">125 / 125</td>
+      <td align="center">🟢&nbsp;Completed</td>
+      <td align="center"><code>125&nbsp;/&nbsp;125</code></td>
       <td align="left">Pathfinding, Algorithms</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="3"><kbd>M 3</kbd></td>
+      <td align="center" valign="middle" rowspan="3"><kbd>M&nbsp;3</kbd></td>
       <td align="left"><strong>Codexion</strong></td>
-      <td align="center">🔵 In Progress</td>
+      <td align="center">🔵&nbsp;In&nbsp;Progress</td>
       <td align="center"><code>-</code></td>
       <td align="left">Concurrency, POSIX threads, Mutexes (C)</td>
     </tr>
     <tr>
       <td align="left"><strong>Call me maybe</strong></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center">⚪&nbsp;Pending</td>
       <td align="center"><code>-</code></td>
       <td align="left">LLM Function Calling, Constrained decoding, Pydantic</td>
     </tr>
     <tr>
       <td align="left"><strong>Fly-in</strong></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center">⚪&nbsp;Pending</td>
       <td align="center"><code>-</code></td>
       <td align="left">Pathfinding, Graph algorithms, OOP (Python)</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="1"><kbd>M 4</kbd></td>
-      <td align="left"><em>Comming soon...</em></a></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center" valign="middle" rowspan="1"><kbd>M&nbsp;4</kbd></td>
+      <td align="left"><em>Coming soon...</em></td>
+      <td align="center">⚪&nbsp;Pending</td>
       <td align="center"><code>-</code></td>
       <td align="left">-</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="1"><kbd>M 5</kbd></td>
-          <td align="left"><em>Comming soon...</em></a></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center" valign="middle" rowspan="1"><kbd>M&nbsp;5</kbd></td>
+      <td align="left"><em>Coming soon...</em></td>
+      <td align="center">⚪&nbsp;Pending</td>
       <td align="center"><code>-</code></td>
       <td align="left">-</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="1"><kbd>M 6</kbd></td>
-      <td align="left"><em>Comming soon...</em></a></td>
-      <td align="center">⚪ Pending</td>
+      <td align="center" valign="middle" rowspan="1"><kbd>M&nbsp;6</kbd></td>
+      <td align="left"><em>Coming soon...</em></td>
+      <td align="center">⚪&nbsp;Pending</td>
       <td align="center"><code>-</code></td>
       <td align="left">-</td>
     </tr>
