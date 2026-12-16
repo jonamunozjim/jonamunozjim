@@ -17,6 +17,7 @@ $ whoami --verbose
 > Role      : Software Developer @ 42 Málaga | Ex-Quality Engineer (Automotive)
 > Mindset   : Zero-Defect Culture · Root Cause Analysis · Six Sigma · Clean Standards
 > Building  : Memory-safe C, concurrent systems (POSIX), and validated Python architectures
+> Target    : Cybersecurity · ISO/IEC 27001 (InfoSec) · ISO/IEC 42001 (AI Governance)
 ```
 
 <table align="center">
