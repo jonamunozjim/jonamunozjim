@@ -177,7 +177,7 @@ $ whoami --verbose
       <td align="left">Data validation, Pydantic</td>
     </tr>
     <tr>
-      <td align="left"><a href="https://github.com/jonamunozjim/Python_Modules/tree/main/b2br"><strong>born2beroot</strong></a></td>
+      <td align="left"><a href="https://github.com/jonamunozjim/b2br"><strong>born2beroot</strong></a></td>
       <td align="center">🟢&nbsp;Completed</td>
       <td align="center"><code>125&nbsp;/&nbsp;125</code></td>
       <td align="left">System administration, Virtualization</td>
